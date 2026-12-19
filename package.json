@@ -1,0 +1,19 @@
+{
+  "name": "8bit",
+  "version": "1.0.0",
+  "description": "Vite Three.js Project",
+  "main": "src/main.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "postprocessing": "^6.37.7",
+    "three": "^0.179.1"
+  },
+  "devDependencies": {
+    "vite": "^7.1.2",
+    "vite-plugin-glsl": "^1.5.1"
+  }
+}
